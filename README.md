@@ -9,7 +9,7 @@ Plain HTML, CSS and a little JavaScript. No build step, no framework, no trackin
 3. Go to Settings > Pages and set the source to "Deploy from a branch", branch `main`, folder `/ (root)`.
 4. Wait a minute or two, then open https://623dks.github.io
 
-The repo name matters: `623dks.github.io` is your user site, so it lives at the root URL. Your existing project pages (like `/ng-market-regime/`) keep working.
+The repo name matters: `deep.shukla.github.io` is your user site, so it lives at the root URL. Your existing project pages (like `/ng-market-regime/`) keep working.
 
 ## Editing
 
